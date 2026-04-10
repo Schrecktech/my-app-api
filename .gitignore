@@ -1,0 +1,25 @@
+# dependencies
+node_modules/
+
+# build output
+dist/
+
+# environment
+.env
+.env*.local
+
+# debug
+npm-debug.*
+
+# macOS
+.DS_Store
+
+# typescript
+*.tsbuildinfo
+
+# IDE
+.vscode/
+.idea/
+
+# Local Claude Code config
+.claude/CLAUDE.md
